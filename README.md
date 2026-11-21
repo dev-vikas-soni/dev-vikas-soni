@@ -1,89 +1,91 @@
-# Hi 👋, I'm Vikas Soni
 
-### Senior Android Engineer | Kotlin Multiplatform | Jetpack Compose | OSS
+# Vikas Soni
 
-Senior Android Engineer with 7+ years of experience building scalable mobile applications.
+### Senior Android & Kotlin Engineer · Open-Source Builder · Developer Tooling
 
-💡 Passionate about:
+I build Android platforms, developer tools, and open-source software focused on making engineering workflows better.
 
-* Kotlin Multiplatform
-* Android Architecture
-* Jetpack Compose
-* Developer Tooling
-* Open Source
+With nearly **8 years of experience in software engineering**, I work across Android, Kotlin Multiplatform, application architecture, performance engineering, and developer productivity.
 
-✍️ Technical Writer | OSS Contributor | Aspiring Google Developer Expert (GDE)
+Currently building tools that help Android engineers understand their codebases, identify problems, and ship more reliable software.
+
+**Currently focused on:** Android tooling, memory analysis, Gradle engineering, Kotlin Multiplatform, and AI-assisted developer workflows.
 
 ---
 
-## 🛠 Tech Stack
+## What I'm Building 👨🏼‍💻
 
-### Mobile
+### 🔬 [LeakLens](https://github.com/dev-vikas-soni/leak-lens) — Android Memory Intelligence
 
-* Kotlin
-* Android SDK
-* Jetpack Compose
-* Kotlin Multiplatform
+An Android Studio plugin that brings memory debugging and investigation directly into the IDE.
 
-### Architecture
+- Host-side heap dump analysis using ADB and Shark.
+- Memory leak investigation and root-cause exploration.
+- Semantic object lifetime analysis.
+- AI-assisted fix recommendations.
+- Designed to work without adding an SDK to the target application.
 
-* MVVM
-* Clean Architecture
-* Modularization
+[GitHub Repository](https://github.com/dev-vikas-soni/leak-lens) · [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/32079-leaklens--android-memory-leak-detector--ai-fix-assistant)
 
-### Tools
+### ⚙️ [Gradle Lighthouse](https://github.com/dev-vikas-soni/gradle-lighthouse) — Build & Architecture Intelligence
 
-* Coroutines & Flow
-* Hilt / Koin
-* Firebase
-* CI/CD
-* Gradle
+A Gradle plugin designed to help Android and Kotlin teams understand project architecture and build quality.
 
----
+- Gradle build auditing.
+- Module dependency graph analysis.
+- Circular dependency detection.
+- Architecture quality insights.
+- CI/CD reporting and regression analysis.
 
-## Featured Projects
-
-### 🔥 Lighthouse Gradle Plugin
-
-Developer productivity plugin for Android & Kotlin projects.
-
-### 📱 Retrofit Streaming App
-
-Streaming AI Resposne in form of JSON data through Retrofit Library 
+[Explore Gradle Lighthouse](https://github.com/dev-vikas-soni/gradle-lighthouse)
 
 ---
 
-## 🌱 Currently Exploring
+## 🛠️ Engineering Interests
 
-* Compose Multiplatform
-* Kotlin/Wasm
-* AI-powered mobile apps
-* Android performance optimization
-
----
-
-## ✍️ Writing & Community
-
-* Android Technical Articles
-* Open Source Contributions
-* Sharing Android & KMP learnings
+| Domain | Focus |
+|---|---|
+| Android Engineering | Kotlin, Jetpack Compose, Android SDK |
+| Cross-platform | Kotlin Multiplatform |
+| Architecture | Modularization, Clean Architecture, scalable systems |
+| Performance | Memory profiling, leak detection, build optimization |
+| Developer Tooling | Android Studio plugins, Gradle, IDE integrations |
+| AI Engineering | Gemini, AI-assisted workflows |
+| Quality Engineering | Testing, static analysis, CI/CD |
 
 ---
 
-## 🤝 Connect With Me
+## 🌍 Open Source & Community
 
-* LinkedIn: https://www.linkedin.com/in/vikas-soni-052013160/
-* Medium: https://medium.com/@vikasacsoni9211
+I enjoy building in public, collaborating with developers, and sharing engineering knowledge.
 
-## 🔥 GitHub Streak
+- 🎤 Speaker at **droidCon India 2026** — *Beyond Leak Detection: Building an End-to-End Memory Debugging Workflow Inside Android Studio*.
+- 🛠 Creator and maintainer of LeakLens and Gradle Lighthouse.
+- ✍️ Technical writing on Android, Kotlin, and software engineering.
+- 🌱 Interested in collaborating with developers building Android tooling and open-source infrastructure.
+
+---
+
+## ✍️ Writing & Knowledge Sharing
+
+I write about practical Android engineering, Kotlin, architecture, performance, and developer tooling.
+
+- [Medium](https://medium.com/@vikasacsoni9211)
+- [DroidUnplugged](https://droidunplugged.com)
+
+---
+
+## 🤝 Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/in/vikas-soni-052013160/)
+- [GitHub](https://github.com/dev-vikas-soni)
+- [Medium](https://medium.com/@vikasacsoni9211)
+- [DroidUnplugged](https://droidunplugged.com)
+
+**Open to:** Open-source collaborations, Android engineering discussions, developer tooling, and speaking opportunities.
+
+---
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=dev-vikas-soni&theme=tokyonight" />
+  <i>Build things that solve real engineering problems. Make them useful. Share what you learn.</i>
 </p>
-
-## 👀 Profile Views
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=dev-vikas-soni&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
-
